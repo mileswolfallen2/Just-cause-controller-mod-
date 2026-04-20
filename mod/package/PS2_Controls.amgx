@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+< AntiMicroX>
+    <CurrentInputProfile>
+        <Buttons>
+            <!-- On Foot Controls -->
+            <Button1>KEY_W</Button1>  <!-- Left Stick Up - Move Forward -->
+            <Button2>KEY_S</Button2>  <!-- Left Stick Down - Move Back -->
+            <Button3>KEY_A</Button3>  <!-- Left Stick Left - Strafe Left -->
+            <Button4>KEY_D</Button4>  <!-- Right Stick Right - Strafe Right -->
+            
+            <!-- Right Stick - Aim/Look -->
+            <Button5>MOUSE_MOVE_X_PLUS</Button5>
+            <Button6>MOUSE_MOVE_X_MINUS</Button6>
+            <Button7>MOUSE_MOVE_Y_PLUS</Button7>
+            <Button8>MOUSE_MOVE_Y_MINUS</Button8>
+            
+            <!-- Face Buttons -->
+            <Button10>KEY_SPACE</Button10>  <!-- Circle - Jump -->
+            <Button11>KEY_E</Button11>     <!-- X - Use/Enter vehicle -->
+            <Button12>KEY_T</Button12>    <!-- Triangle - Enter vehicle/turret -->
+            <Button13>KEY_F</Button13>     <!-- Square - Grapple -->
+            
+            <!-- Shoulders -->
+            <Button14>KEY_G</Button14>     <!-- L1 - Throw grenade -->
+            <Button15>KEY_R</Button15>     <!-- R1 - Fire -->
+            <Button16>KEY_LSHIFT</Button16>  <!-- L2 - Switch target (or grapple out) -->
+            <Button17>KEY_Q</Button17>       <!-- R2 - Reload -->
+            
+            <!-- D-Pad - Weapons -->
+            <Button19>KEY_1</Button19>  <!-- Dpad Up -->
+            <Button20>KEY_2</Button20>  <!-- Dpad Down -->
+            <Button21>KEY_3</Button21>  <!-- Dpad Left -->
+            <Button22>KEY_4</Button22>  <!-- Dpad Right -->
+            
+            <!-- Menu -->
+            <Button23>KEY_TAB</Button23>  <!-- Select - PDA -->
+            <Button24>KEY_ENTER</Button24>  <!-- Start - Pause -->
+            
+            <!-- Triggers - VEHICLE CONTROLS -->
+            <!-- R1 = Gas (PS2 version) -->
+            <Button15>KEY_W</Button15>  <!-- R1 - Accelerate (override for vehicles) -->
+            <!-- L1 = Brake (PS2 version) -->
+            <Button14>KEY_S</Button14>  <!-- L1 - Brake/Reverse -->
+            
+            <!-- Vehicle face buttons -->
+            <Button10>KEY_SPACE</Button10>  <!-- Circle - Handbrake -->
+            <Button13>KEY_F</Button13>     <!-- X - Exit to parachute -->
+            <Button12>KEY_E</Button12>    <!-- Triangle - Exit vehicle -->
+            <Button11>KEY_LSHIFT</Button11>  <!-- Square - Fire weapons -->
+        </Buttons>
+        <Joys>
+            <Joy>
+                <Stick1>
+                    <Up>KEY_W</Up>
+                    <Down>KEY_S</Down>
+                    <Left>KEY_A</Left>
+                    <Right>KEY_D</Right>
+                </Stick1>
+                <Stick2>
+                    <Up>MOUSE_MOVE_Y_MINUS</Up>
+                    <Down>MOUSE_MOVE_Y_PLUS</Down>
+                    <Left>MOUSE_MOVE_X_MINUS</Left>
+                    <Right>MOUSE_MOVE_X_PLUS</Right>
+                </Stick2>
+                <Button0>KEY_E</Button0>   <!-- Cross/X -->
+                <Button1>KEY_SPACE</Button1>  <!-- Circle/O -->
+                <Button2>KEY_T</Button2>  <!-- Triangle -->
+                <Button3>KEY_F</Button3>  <!-- Square -->
+                <Button4>KEY_G</Button4>  <!-- L1 -->
+                <Button5>KEY_R</Button5>  <!-- R1 -->
+                <Button6>KEY_LSHIFT</Button6>  <!-- L2 -->
+                <Button7>KEY_Q</Button7>   <!-- R2 -->
+                <Button8>KEY_TAB</Button8>  <!-- Select -->
+                <Button9>KEY_ENTER</Button9>  <!-- Start -->
+                <Button10>MOUSE_L</Button10>  <!-- L3 -->
+                <Button11>MOUSE_R</Button11>  <!-- R3 -->
+                <Button12>KEY_1</Button12>  <!-- Dpad Up -->
+                <Button13>KEY_2</Button13>  <!-- Dpad Down -->
+                <Button14>KEY_4</Button14>  <!-- Dpad Left -->
+                <Button15>KEY_3</Button15>  <!-- Dpad Right -->
+            </Joy>
+        </Joys>
+    </CurrentInputProfile>
+</AntiMicroX>

@@ -1,0 +1,40 @@
+{
+    "tasks": [
+        {
+            "type": "shell",
+            "label": "Build JC1 Controller",
+            "command": "cl",
+            "args": [
+                "/O2",
+                "/MD",
+                "/W3",
+                "/LD",
+                "/D_CRT_SECURE_NO_WARNINGS",
+                "/I.",
+                "JustCauseController.cpp",
+                "/link",
+                "winmm.lib",
+                "/out:JustCauseController.dll",
+                "/dll"
+            ],
+            "options": {
+                "cwd": "${workspaceFolder}",
+                "shell": {
+                    "executable": "cmd.exe",
+                    "args": [
+                        "/c",
+                        "${command}"
+                    ]
+                }
+            },
+            "problemMatcher": [
+                "$msvc"
+            ],
+            "group": {
+                "kind": "build",
+                "isDefault": true
+            }
+        }
+    ],
+    "version": "2.0.0"
+}
